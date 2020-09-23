@@ -1,1 +1,1 @@
-Testing WebHook usage with Azure Functions. Yeaaah
+Testing WebHook usage with Azure Functions.
